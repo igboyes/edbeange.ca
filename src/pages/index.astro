@@ -1,0 +1,51 @@
+---
+import "../styles/global.css";
+
+const name = "Edwin Russel Beange";
+
+const years = "1956 – 2025";
+
+const paragraphs = [
+	"On Sunday, March 9, Edwin Russel Beange crossed his last big Finish Line, encircled by the profound love of his family.",
+	"To Ed, heaven was the life he created and lived every day here on Earth. Each day was filled pursuing his many passions. A 5:00 a.m. swim meetup, cycle to work, afternoon training session, followed by an evening basketball or hockey game was an ideal day in the life of Eddy. Be it work or play, he wove himself a remarkable network of teammates, many of whom became lifelong friends, companions in sport and fellow adventure seekers. Ed would tell you it was never about the Finish Line, rather a successful life could best be measured through one's friendships and the love of those surrounding them. In this way, he was a true champion.",
+	"Ed's greatest legacy was his unwavering desire to share what he had and what he loved with others, embodying the idea that “happiness is only real when shared.” Whether lending out his gear, coaching his kids' sports teams, sponsoring a race, preparing a thoughtful spreadsheet, fixing something that most people would simply replace, or gracing you with one of his infamous jokes (oh, so many jokes), his generosity and playful spirit always rippled outward.",
+	"You can take the boy out of Sudbury, but you can't make him stop cracking jokes about it. Though Ed frequently claimed that all he had to play with growing up was a rock and a stick, he spent an idyllic childhood surrounded by a large and lively clan of Beanges, as well as his mother's Wegzenouski family. This was the source of his deeply held values of family, fun and curiosity.",
+	"This curiosity led him to Western University where he completed his Engineering degree followed by an MBA at Ivey School of Business, before being headhunted by MacDonald Dettwiler to Vancouver. For Ed, settling on the West Coast near excellent skiing and windsurfing was a dream come true. Soon after arriving, he met his life partner, Pam, with whom he raised his beautiful family.",
+	"Ed was the proud owner of Hansen Industries from 1991 to 2023. He steered the company through good and hard times: a testament to his vision, determination and commitment. He cultivated a company culture that celebrated diversity, teamwork and working as hard as you play. Ed was grateful for the shared wisdom, invaluable support, and friendships he gained over the years from his TEC Canada Group as well as CME-MEC (Canadian Manufacturers and Exporters).",
+	"We remember Eddy on the shores of Savary Island, enjoying a morning swim, an afternoon row, and an evening windsurf across the horizon. We feel him in the crisp morning air skiing down Whisky Jack, cycling along the Arbutus Greenway, and dancing across the waves of the Salish Sea in his beloved Pursuit. To his family he was Dad and Eddy; to others he was known as The Legend, Coach Ed, Edwino or Mr. Ed. We all hold him in our hearts with so much love.",
+	"Ed is survived by his wife Pam Whittall, children Maddie (Ian Boyes), Will (Meghan Dougan), Chloe (Ian Paterson) and brother Keith (Louise Alepin). Our family would like to share our immense gratitude for the loving care given to Ed by Cecile de Guzman and the invaluable support and kindness of the BC Cancer Agency, Vancouver Coastal Health Palliative Care Team and Saint John Hospice. We are so grateful for the unstoppable outpouring of love and generosity from everyone who loved Ed. We cannot imagine these past eighteen months without you.",
+];
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="generator" content={Astro.generator} />
+		<title>{name}</title>
+	</head>
+	<body class="bg-stone-50 text-stone-800 antialiased">
+		<main class="mx-auto max-w-2xl px-6 py-16 sm:py-24">
+			<figure class="mb-12 flex justify-center">
+				<img
+					src="/edwin.jpg"
+					alt={name}
+					class="w-64 rounded-sm shadow-md sm:w-72"
+				/>
+			</figure>
+
+			<h1 class="mb-10 text-center font-serif text-4xl tracking-tight text-stone-900 sm:text-5xl">
+				{name}
+			</h1>
+			<p class="-mt-6 mb-12 text-center font-serif text-lg tracking-widest text-stone-500">
+				{years}
+			</p>
+
+			<article class="space-y-6 font-serif text-lg leading-relaxed">
+				{paragraphs.map((p) => <p>{p}</p>)}
+			</article>
+		</main>
+	</body>
+</html>
